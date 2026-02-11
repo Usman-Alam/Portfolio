@@ -1,0 +1,228 @@
+Choudhary Usman Alam
+
+Computer Science Undergraduate | Machine Learning & AI Systems
+
+📍 Lahore, Pakistan
+📧 26100383@lums.edu.pk
+
+🔗 GitHub: Usman-Alam
+🔗 Hugging Face: huggingface.co/usmanalam82
+
+HOME
+
+Computer Science undergraduate at LUMS with strong experience in machine learning systems, large language models, computer vision, and human-centered AI.
+
+I build end-to-end AI systems—from user research and problem formulation to model development, evaluation, and deployment—across domains including healthcare, education, and safety-critical conversational AI.
+
+Currently seeking research-oriented and engineering roles in Machine Learning, AI Systems, and Applied Research.
+
+[View Projects] · [Download CV] · [GitHub] · [LinkedIn]
+
+ABOUT
+
+I am a Computer Science undergraduate at Lahore University of Management Sciences (LUMS) with a CGPA of 3.81/4.00, consistently ranked on the Dean’s Honor List (2022–2025) and supported by national and university merit scholarships.
+
+My work focuses on machine learning and AI systems with real users in mind. I have experience spanning LLM fine-tuning, retrieval-augmented generation, computer vision, 3D reconstruction, and human–computer interaction, with multiple research projects targeting top-tier venues.
+
+I am particularly interested in building technically rigorous, safe, and deployable AI systems, especially in high-impact domains such as healthcare, education, and mental health.
+
+EDUCATION
+Lahore University of Management Sciences (LUMS)
+
+B.S. Computer Science
+September 2022 – Present
+CGPA: 3.81 / 4.00
+
+Honors & Scholarships
+
+Dean’s Honor List (2022–2025)
+
+Quaid-e-Azam National Merit Scholarship
+
+LUMS Merit Scholarship (top-ranked incoming cohort)
+
+Relevant Coursework
+Data Structures, Algorithms, Operating Systems, Databases, Machine Learning, Deep Learning, Computer Vision, Human–Computer Interaction, Modeling the Environment
+
+RESEARCH EXPERIENCE
+Final Year Project — HCI + AI
+
+Mitigating Implicit Gender Bias in Pre-Teens Using LLM-Powered Interventions
+September 2025 – Present
+Supervisor: Dr. Suleman Shahid (LUMS)
+Target venue: IDC 2026
+
+Designed and conducted ethically approved user studies with children and parents
+
+Led participatory design sessions exploring perceptions of professions and gender roles
+
+Co-developed a web-based interactive intervention presenting counter-stereotypical scenarios
+
+Engineering an LLM-assisted personalization pipeline with age-appropriate and culturally sensitive responses
+
+Preparing evaluation framework and contributing to manuscript development
+
+Directed Research — HCI + Computer Vision
+
+Patient-Specific 3D Avatars for Clinical Decision Support
+June 2025 – Present
+Supervisor: Dr. Basmaa Ali (LUMS, Harvard Medical School)
+Target venue: MICCAI 2026
+
+Built an implicit 3D reconstruction pipeline (PIFuHD-style) to generate patient-specific avatars from 2D images
+
+Developing avatar libraries and feature-based retrieval systems
+
+Designed organ-level overlays highlighting disease markers and severity
+
+Implemented interactive 3D visualization for clinical consultation workflows
+
+Undergraduate Research — HCI
+
+Humraaz: Conversational Health Journaling for Older Adults
+January 2025 – September 2025
+Supervisor: Dr. Suleman Shahid (LUMS)
+Target venue: CHI 2026 (Late-Breaking Work)
+
+Conducted interviews and focus groups with elderly users
+
+Led user research, persona creation, and journey mapping
+
+Co-designed and evaluated high-fidelity prototypes through usability testing
+
+Contributed to paper authorship and poster preparation
+
+SELECTED PROJECTS
+3D Room Reconstruction from 2D Images
+
+Technologies: NumPy, OpenCV, Three.js
+[GitHub] · [Report]
+
+Built a two-view reconstruction pipeline using feature detection, essential matrix estimation, and triangulation
+
+Implemented depth estimation and an interactive 3D viewer using Three.js
+
+Enabled virtual walkthroughs of indoor environments from standard images
+
+Deer Species Classification for Wildlife Monitoring
+
+Technologies: PyTorch, OpenCV, YOLO (MegaDetector)
+[GitHub] · [Report]
+
+Built an automated wildlife monitoring pipeline using MegaDetector and CNN/ResNet-50 classifiers
+
+Performed data cleaning, augmentation, and optimization for low-light environments
+
+Achieved 95% classification accuracy in real-world conditions
+
+Newspaper Article Classification
+
+Technologies: Python, scikit-learn, PyTorch, Hugging Face
+
+Implemented multiple classifiers using TF-IDF feature engineering
+
+Conducted hyperparameter tuning and comparative evaluation
+
+Achieved 98% classification accuracy across five categories
+
+Fleeto — Campus Delivery Platform
+
+Technologies: Next.js, Node.js, MongoDB, TypeScript, Selenium
+[GitHub] · [Live]
+
+Developed a full-stack campus delivery platform with multi-role access
+
+Implemented real-time order tracking, subscriptions, and automated testing
+
+Deployed on Vercel with production-ready architecture
+
+INDUSTRY EXPERIENCE
+Software Engineer Intern — AI
+
+10Pearls | Lahore, Pakistan
+July 2025 – December 2025
+
+Project: Safety-critical conversational AI for mental health support
+
+Fine-tuned open-source LLMs (Gemma, Mistral, Qwen) for culturally grounded mental-health dialogue
+
+Evaluated models using DeepEval across safety, coherence, and hallucination metrics
+
+Implemented guardrails for harmful content detection and crisis escalation
+
+Deployed models via Hugging Face for internal evaluation
+
+Achieved strong safety and reliability scores in sensitive conversational contexts
+
+Web Development Intern
+
+CallConnect BPO | Lahore, Pakistan
+October 2023 – December 2023
+
+Refactored legacy UI components and implemented modern frontend features
+
+Supported backend content workflows and usability improvements
+
+Improved engagement and user feedback rates through user-flow redesign
+
+TEACHING EXPERIENCE
+Undergraduate Teaching Assistant
+
+LUMS | September 2024 – Present
+
+Courses assisted:
+
+Intro to Problem Solving
+
+Data Structures
+
+Human–Computer Interaction
+
+Intro to Arabic Language
+
+Led tutorials, office hours, and assessments for 200+ students
+
+Designed problem sets and supported grading
+
+Mentored students across diverse academic backgrounds
+
+COMMUNITY & LEADERSHIP
+
+Project Justuju (School Head): Led educational initiative with 42 intern teachers
+
+One School at a Time: Mathematics teacher for Grade 6–7 students
+
+LUMS Student Mentorship Program: Mentor to first-year students
+
+LUMS Arts Club: Event lead and participating calligraphy artist
+
+COMPETITIONS & CERTIFICATIONS
+
+Generative AI Hackathon: Built symptom-checking physician chatbot with safety guardrails
+
+Generative AI Application Developer Certificate (HEC/NCEAC): Skilled Performer
+
+Teaching Assistant Professional Development Program
+
+Data Science Summer School (DS3 2023), Hertie School
+
+TECHNICAL SKILLS
+
+Languages: Python, C++, JavaScript, TypeScript, SQL, HTML, CSS
+ML & AI: PyTorch, TensorFlow, Hugging Face, LangChain, scikit-learn
+Computer Vision & 3D: OpenCV, YOLO, PIFuHD, Three.js
+Web & Systems: React, Next.js, Node.js, Django, MongoDB, Docker
+Tools: Git/GitHub, Kaggle, Colab, Selenium, Linux/WSL
+
+CONTACT
+
+📧 26100383@lums.edu.pk
+
+🔗 GitHub: Usman-Alam
+🔗 Hugging Face: usmanalam82
+
+Final note (not to be displayed)
+
+This portfolio should feel serious, research-aware, and technically grounded.
+Projects and research must be more prominent than skills.
+No decorative elements that distract from content.
